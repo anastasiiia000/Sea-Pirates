@@ -1,0 +1,9 @@
+{
+  "name": "morskoy-boy-client",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "serve": "python -m http.server 8080",
+    "check": "node --check app.js && node --check game-engine.mjs"
+  }
+}

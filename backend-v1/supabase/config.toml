@@ -1,0 +1,4 @@
+project_id = "morskoy-battleship"
+
+[functions.game-api]
+verify_jwt = true

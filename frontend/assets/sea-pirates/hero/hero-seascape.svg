@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 720" fill="none">
+<defs>
+  <linearGradient id="sea" x1="490" y1="405" x2="490" y2="720" gradientUnits="userSpaceOnUse"><stop stop-color="#0E5261"/><stop offset="1" stop-color="#061D2B"/></linearGradient>
+  <linearGradient id="sail" x1="430" y1="90" x2="650" y2="420" gradientUnits="userSpaceOnUse"><stop stop-color="#F8F1DF"/><stop offset="1" stop-color="#CBBE9D"/></linearGradient>
+  <linearGradient id="wood" x1="280" y1="460" x2="700" y2="560" gradientUnits="userSpaceOnUse"><stop stop-color="#E7B76E"/><stop offset=".48" stop-color="#8A563A"/><stop offset="1" stop-color="#D18A4D"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F4D38D"/><stop offset="1" stop-color="#A87839"/></linearGradient>
+  <radialGradient id="moon" cx="0" cy="0" r="1" gradientTransform="matrix(0 180 -180 0 725 145)" gradientUnits="userSpaceOnUse"><stop stop-color="#F4D69C" stop-opacity=".36"/><stop offset="1" stop-color="#F4D69C" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="140" y="60" width="720" height="590" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="17"/></filter>
+  <pattern id="chart" width="58" height="58" patternUnits="userSpaceOnUse"><path d="M58 0H0V58" stroke="#A2C0B9" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<circle cx="725" cy="145" r="210" fill="url(#moon)"/>
+<circle cx="725" cy="145" r="61" fill="#EBCB8A" fill-opacity=".85"/>
+<circle cx="725" cy="145" r="53" fill="#F7DEAD" fill-opacity=".8"/>
+<path d="M0 355 68 311l44 16 66-62 56 33 67-47 60 41 80-85 68 61 54-45 63 39 61-64 75 54 62-29 66 40 56-23v196H0V355Z" fill="#345A61" fill-opacity=".52"/>
+<path d="M0 390 88 340l67 28 74-56 58 26 59-42 71 54 59-30 70 42 73-36 71 43 70-32 81 49 58-19v186H0V390Z" fill="#1C4753" fill-opacity=".82"/>
+<path d="M0 433c95-26 148-13 241 10 92 22 134-28 225-19 92 9 135 41 230 20 85-18 167-15 284 19v257H0V433Z" fill="url(#sea)"/>
+<path d="M0 478c98-25 168-11 253 12 95 26 153-24 239-17 108 9 154 43 254 18 86-22 150-10 234 9" stroke="#7DB2B0" stroke-opacity=".55" stroke-width="3"/>
+<path d="M0 533c102-28 187-12 277 11 89 23 144-17 238-14 102 3 163 37 256 13 77-20 142-11 209 8" stroke="#B6C7B4" stroke-opacity=".18" stroke-width="2"/>
+<path d="M0 600c90-21 161-16 252 8 103 27 162-17 259-15 102 3 154 29 244 13 93-17 157-8 225 7" stroke="#9DB9B0" stroke-opacity=".17" stroke-width="2"/>
+<path d="M0 0h980v720H0z" fill="url(#chart)"/>
+<!-- distant ship -->
+<g opacity=".55" transform="translate(72 300) scale(.43)">
+ <path d="M20 200h210l-28 39H52z" fill="#071F2A" stroke="#C69B5B" stroke-width="7"/>
+ <path d="M122 22v175M168 50v147" stroke="#8A6A45" stroke-width="8"/>
+ <path d="M125 30 55 161h67zM132 45l77 116h-77zM171 59l-48 103h48z" fill="#DFD7C2" stroke="#9B845C" stroke-width="4"/>
+ <path d="M165 48 193 57l-28 18z" fill="#C96D4E"/>
+</g>
+<!-- hero ship shadow -->
+<ellipse cx="500" cy="558" rx="264" ry="48" fill="#020F18" fill-opacity=".56" filter="url(#shadow)"/>
+<!-- main galleon -->
+<g transform="translate(110 45)">
+  <!-- mast & rigging -->
+  <path d="M389 70 389 496M526 111 526 484M654 165 654 462" stroke="#6D4A32" stroke-width="14" stroke-linecap="round"/>
+  <path d="M389 92 230 426M389 92 576 444M526 127 413 436M526 127 687 430M654 176 575 426M654 176 754 410" stroke="#C1A475" stroke-opacity=".62" stroke-width="3"/>
+  <!-- sails -->
+  <path d="M376 103 248 379Q313 399 389 375V103H376Z" fill="url(#sail)" stroke="#8C7959" stroke-width="5"/>
+  <path d="M399 104 530 350Q467 380 399 367V104Z" fill="#EEE5D0" stroke="#8C7959" stroke-width="5"/>
+  <path d="M515 144 420 340Q470 357 528 335V144Z" fill="#E9E0CB" stroke="#8C7959" stroke-width="5"/>
+  <path d="M536 144 653 344Q590 362 536 336V144Z" fill="url(#sail)" stroke="#8C7959" stroke-width="5"/>
+  <path d="M645 188 575 353Q614 366 657 350V188Z" fill="#E7DDC6" stroke="#8C7959" stroke-width="5"/>
+  <path d="M663 188 744 336Q703 356 663 350V188Z" fill="#F5EBDD" stroke="#8C7959" stroke-width="5"/>
+  <!-- sail ribs -->
+  <path d="M267 336q59 17 111 6M414 316q58 15 105 0M435 279q43 13 78 2M556 306q45 14 84 1M587 274q36 10 58 2" stroke="#B4A17B" stroke-opacity=".52" stroke-width="3"/>
+  <!-- flags -->
+  <path d="M382 60 427 74 382 92Z" fill="#D88953"/>
+  <path d="M520 101 563 113 520 132Z" fill="#D88953"/>
+  <!-- deck and hull -->
+  <path d="M195 424q62 20 168 17 129-3 285-36l68-27-40 108q-171 52-370 24-89-12-145-58l34-28Z" fill="url(#wood)" stroke="#4D352C" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M203 426q157 33 365 3 85-12 143-39" stroke="#F1C27B" stroke-width="7" stroke-linecap="round"/>
+  <path d="M250 459q166 33 349-4M290 480q139 24 265-6" stroke="#573A2E" stroke-opacity=".76" stroke-width="6"/>
+  <path d="M233 430q-26-12-40 0l-17 31 39 12" fill="#DDAA68" stroke="#4D352C" stroke-width="7"/>
+  <path d="M683 378q49-28 91-60l-6 55-47 32" fill="#B77A48" stroke="#4D352C" stroke-width="7"/>
+  <!-- gun ports / ornament -->
+  <g fill="#172F3A" stroke="#E2B874" stroke-width="4"><circle cx="300" cy="447" r="8"/><circle cx="360" cy="455" r="8"/><circle cx="422" cy="455" r="8"/><circle cx="484" cy="448" r="8"/><circle cx="546" cy="434" r="8"/></g>
+  <path d="M385 441q76 20 155 0" stroke="#F4CE89" stroke-width="5" stroke-linecap="round"/>
+  <path d="M389 394 410 416 389 434 368 416Z" fill="#DDB36C" stroke="#694B32" stroke-width="5"/>
+  <circle cx="389" cy="416" r="9" fill="#14333B"/>
+</g>
+<!-- foam and decorative swell -->
+<g stroke="#D8E5D8" stroke-opacity=".42" stroke-width="4" stroke-linecap="round">
+ <path d="M63 562q30-12 60 0t59 0M105 596q37-15 76 0t78 0M732 562q39-15 78 0t78 0M710 601q33-11 65 0t65 0"/>
+</g>
+<g fill="#E8C98D" fill-opacity=".8"><circle cx="126" cy="127" r="2"/><circle cx="174" cy="93" r="2"/><circle cx="820" cy="270" r="2"/><circle cx="866" cy="315" r="2"/><circle cx="760" cy="54" r="2"/></g>
+</svg>

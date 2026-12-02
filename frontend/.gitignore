@@ -1,0 +1,4 @@
+# Do not commit server-side secrets or local environment files.
+.env
+.env.*
+!.env.example

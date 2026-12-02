@@ -1,0 +1,18 @@
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies and runtime artifacts
+node_modules/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+*.log
+.vscode/
+.idea/
+
+# Local Supabase state
+.supabase/
+supabase/.temp/

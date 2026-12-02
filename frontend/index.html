@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b28">
+  <meta name="description" content="Sea Pirates — командная образовательная игра по геометрии для 8 класса.">
+  <title>Sea Pirates — Морской бой · геометрия, 8 класс</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/sea-pirates/browser/favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./config.js"></script>
+</head>
+<body>
+  <div class="ambient ambient--one"></div><div class="ambient ambient--two"></div>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Sea Pirates — на главную">
+        <span class="brand-mark"><img src="./assets/sea-pirates/branding/logo-emblem.svg" alt=""></span>
+        <span class="brand-copy"><strong>SEA PIRATES</strong><small>МОРСКОЙ БОЙ · GEOMETRY 08</small></span>
+      </a>
+      <nav class="primary-nav" aria-label="Главная навигация">
+        <a class="nav-link is-current" href="#app">Игра</a>
+        <a class="nav-link" href="#how-it-works">Как играть</a>
+        <button id="demoButton" class="nav-link nav-link--demo" type="button" aria-pressed="false"><span class="nav-play">▶</span> Демо проекта</button>
+      </nav>
+      <div class="topbar-right">
+        <span id="connectionStatus" class="connection-pill offline"><i></i> Не подключено</span>
+        <button id="exitButton" class="button button-ghost hidden" type="button">Выйти из комнаты <span>↗</span></button>
+      </div>
+    </header>
+
+    <main id="app" class="main-content" aria-live="polite" data-view="home" data-role="guest">
+      <section class="loading-panel"><span class="spinner"></span><p>Поднимаем паруса…</p></section>
+    </main>
+
+    <footer class="footer-note"><span class="footer-anchor">⚓</span><span>SEA PIRATES · Учебная игра по теме «Четырёхугольники»</span><span class="footer-coordinate">44° 06′ N&nbsp;&nbsp; 12° 34′ E</span></footer>
+  </div>
+  <div id="toastRegion" class="toast-region" aria-live="assertive" aria-atomic="true"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
